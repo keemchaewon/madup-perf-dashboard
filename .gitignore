@@ -1,0 +1,16 @@
+# 무탠다드 실제 클라이언트 매출/비용 원본 및 추출본 - public 리포에 올리지 않음
+*.xlsb
+musinsa_media_performance.csv
+
+# 런타임 산출물/캐시
+__pycache__/
+*.pyc
+streamlit.log
+dashboard.html
+
+# claude-config-pack (이 리포와 무관한 별도 설치 소스)
+claude-config-pack-marketer-windows/
+
+# Claude Code 워크스페이스 관련 (앱과 무관)
+.agents/
+skills-lock.json
